@@ -1,4 +1,4 @@
-# Amaan Fareed (`Ryujin-Amane`)
+# Amaan Raja (`Ryujin-Amane`)
 
 **Independent Software Builder & Automation Engineer — Founder of GrandLine Studio**
 
